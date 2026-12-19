@@ -1,0 +1,8 @@
+[flake8]
+max-line-length = 120
+exclude =
+    server/djangoenv,
+    server/frontend/node_modules,
+    */migrations/*,
+    .git,
+    __pycache__
